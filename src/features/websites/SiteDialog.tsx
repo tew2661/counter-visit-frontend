@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useLayoutEffect, useRef } from 'react';
 import { X } from 'lucide-react';
 
 export default function SiteDialog({
@@ -13,9 +13,10 @@ export default function SiteDialog({
   busy?: boolean;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const element = dialog.current!;
     element.showModal();
+    // Close while still connected so the browser can restore focus to the opener.
     return () => element.close();
   }, []);
 
