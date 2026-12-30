@@ -1,0 +1,364 @@
+@media (max-width: 1180px) {
+  :root {
+    --gap: 15px;
+  }
+  .shell {
+    width: 94%;
+  }
+  .metric,
+  .trends,
+  .breakdown {
+    padding: 17px;
+  }
+  .spark {
+    height: 44px;
+    bottom: 38px;
+    width: 31%;
+  }
+  nav {
+    margin-left: 36px;
+    gap: 24px;
+  }
+  .account {
+    gap: 14px;
+  }
+  .user {
+    padding-left: 14px;
+  }
+  .charts {
+    grid-template-columns: minmax(0, 1.7fr) minmax(340px, 1fr);
+  }
+  .user .btn > span:nth-child(2) {
+    display: none;
+  }
+  .metric-label {
+    font-size: 13px;
+    gap: 7px;
+  }
+}
+@media (max-width: 990px) {
+  .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .metric {
+    padding: 15px 19px;
+  }
+  .spark {
+    width: 36%;
+    bottom: 24px;
+    height: 54px;
+  }
+  .topline {
+    align-items: start;
+    flex-direction: column;
+  }
+  .title {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .charts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .breakdown {
+    display: grid;
+    grid-template-columns: 38% 1fr;
+    align-items: center;
+  }
+  .breakdown .panel-header {
+    grid-column: 1/-1;
+  }
+  .shares {
+    margin: auto 0;
+    max-height: 177px;
+  }
+  .bar {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 14px 0 0;
+  }
+  .brand {
+    font-size: 23px;
+  }
+  .brand img {
+    width: 32px;
+    height: 32px;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    height: 49px;
+    margin: 8px 0 0;
+    justify-content: center;
+    gap: 8vw;
+  }
+  .sitepick .floating,
+  .history-filters .popup:first-child .floating {
+    left: 0;
+    right: auto;
+  }
+  .datepick .floating {
+    left: 0;
+    right: auto;
+  }
+  .records .panel-header {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 700px) {
+  :root {
+    --gap: 12px;
+    font-size: 14px;
+  }
+  h1 {
+    font-size: 22px;
+  }
+  h2 {
+    font-size: 16px;
+  }
+  .shell {
+    width: 92%;
+  }
+  main.shell {
+    padding-top: 22px;
+  }
+  .title {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .sync {
+    font-size: 11px;
+    gap: 6px;
+  }
+  nav {
+    gap: 0;
+    justify-content: space-between;
+  }
+  nav a {
+    font-size: 13px;
+    gap: 6px;
+  }
+  nav svg.lucide {
+    width: 16px;
+  }
+  .account {
+    gap: 10px;
+  }
+  .user {
+    padding-left: 9px;
+  }
+  .avatar {
+    height: 32px;
+    width: 32px;
+    font-size: 11px;
+  }
+  .account .down,
+  .account .badge svg:last-child {
+    display: none;
+  }
+  .badge {
+    font-size: 11px;
+    gap: 4px;
+  }
+  .topline {
+    position: relative;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .filters,
+  .history-filters {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 8px;
+  }
+  .btn.drop {
+    width: 100%;
+    padding: 0 9px;
+    gap: 7px;
+    font-size: 13px;
+  }
+  .btn.drop svg {
+    width: 16px;
+  }
+  .user .btn.drop {
+    padding: 0;
+  }
+  .btn.drop .down {
+    margin-left: auto;
+  }
+  .datepick .floating {
+    left: auto;
+    right: 0;
+  }
+  .filters .export {
+    grid-column: 1/-1;
+    font-size: 13px;
+    height: 39px;
+  }
+  .filters .datepick .btn {
+    font-size: 12px;
+  }
+  .metric {
+    padding: 12px;
+  }
+  .metric-label {
+    font-size: 12px;
+    gap: 6px;
+  }
+  .icon-box {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+  }
+  .icon-box svg.lucide {
+    width: 16px;
+    height: 16px;
+  }
+  .value {
+    font-size: 24px;
+    margin: 10px 0;
+  }
+  .help {
+    margin-left: auto;
+  }
+  .help > span {
+    transform: translateX(-93%);
+    width: 154px;
+  }
+  .spark {
+    width: 31%;
+    height: 33px;
+    right: 12px;
+    bottom: 43px;
+  }
+  .compare {
+    font-size: 10.5px;
+    gap: 5px;
+  }
+  .delta {
+    padding: 2px 4px;
+    font-size: 11px;
+  }
+  .trends,
+  .breakdown {
+    padding: 15px;
+  }
+  .legend {
+    font-size: 12px;
+    gap: 16px;
+  }
+  .breakdown {
+    display: block;
+  }
+  .share-ring {
+    margin: 10px auto;
+  }
+  .segment button {
+    padding: 0 7px;
+  }
+  .records .panel-header {
+    padding: 16px;
+  }
+  .pager {
+    gap: 6px;
+    padding: 12px;
+    font-size: 12px;
+  }
+  th,
+  td,
+  th:first-child,
+  td:first-child {
+    padding: 10px 15px;
+  }
+  .daily-table th,
+  .daily-table td {
+    font-size: 12px;
+  }
+  .history-filters .popup:first-child .floating {
+    left: 0;
+    right: auto;
+  }
+}
+@media (max-width: 420px) {
+  .title {
+    flex-direction: column;
+    align-items: start;
+  }
+  .filters .export {
+    position: absolute;
+    right: 0;
+    top: 7px;
+    width: auto;
+    height: 39px;
+    font-size: 12px;
+    padding: 0 10px;
+  }
+  .filters {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  }
+  .datepick .btn.drop {
+    padding: 0 7px;
+    gap: 5px;
+  }
+  .metric-label {
+    font-size: 11.5px;
+    gap: 5px;
+  }
+  .help svg.lucide {
+    width: 12px;
+    height: 12px;
+  }
+  .spark {
+    width: 26%;
+    height: 29px;
+  }
+  nav a {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .datebox {
+    padding: 8px;
+  }
+  .presets button {
+    font-size: 12px;
+    padding: 7px;
+  }
+  .compare {
+    font-size: 10px;
+    gap: 3px;
+  }
+  .breakdown .panel-header {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 365px) {
+  nav svg.lucide,
+  .filters .btn.drop > svg:first-child,
+  .help {
+    display: none;
+  }
+  .metric {
+    padding: 10px 8px;
+  }
+  .value {
+    font-size: 21px;
+  }
+  .segment button {
+    font-size: 11px;
+    padding: 0 6px;
+  }
+  .compare,
+  .delta {
+    font-size: 9px;
+  }
+  .delta svg.lucide {
+    width: 11px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

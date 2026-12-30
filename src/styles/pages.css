@@ -1,0 +1,68 @@
+.entry,
+.empty,
+.onboarding {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  min-height: 235px;
+  color: var(--muted);
+  text-align: center;
+}
+.onboarding {
+  gap: 12px;
+  padding: 25px;
+}
+.onboarding svg {
+  color: var(--blue);
+  width: 34px;
+  height: 34px;
+}
+.onboarding .btn svg {
+  color: white;
+  width: 18px;
+}
+.entry {
+  height: 100svh;
+  color: var(--ink);
+  text-align: left;
+}
+.entry form {
+  padding: 36px;
+  width: min(92vw, 400px);
+}
+.entry h1 {
+  margin: 24px 0 18px;
+  font-size: 22px;
+}
+.entry input {
+  font-size: 16px;
+}
+.entry .btn {
+  width: 100%;
+  margin-top: 16px;
+}
+.error,
+.alert,
+.datebox .error {
+  color: #b32741;
+}
+.alert {
+  padding: 16px 20px;
+  background: #fff2f5;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+footer {
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 12px;
+  padding: 20px 1px;
+}
+footer span,
+footer a {
+  gap: 6px;
+}
+footer svg.lucide {
+  width: 14px;
+  height: 14px;
+}

@@ -1,0 +1,94 @@
+.popup {
+  position: relative;
+  min-width: 0;
+}
+.down.lucide {
+  height: 15px;
+  width: 15px;
+  margin-left: 5px;
+  color: #68778e;
+}
+.drop > span:not(.avatar) {
+  max-width: 155px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.floating {
+  position: absolute;
+  z-index: 5;
+  min-width: 202px;
+  max-width: min(330px, 88vw);
+  width: max-content;
+  right: 0;
+  top: calc(100% + 8px);
+  padding: 6px;
+  border-radius: 13px;
+  box-shadow: 0 12px 42px #27385f20;
+  max-height: 75vh;
+  overflow: auto;
+}
+.option {
+  padding: 11px 12px;
+  border-radius: 7px;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+.option:hover,
+.option.chosen,
+.picked {
+  background: #edf3ff;
+  color: var(--blue);
+}
+.option svg:last-child {
+  margin-left: auto;
+}
+.datebox {
+  padding: 13px;
+}
+.presets,
+.actions {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+}
+.presets {
+  margin: 12px 0 18px;
+}
+.presets button {
+  border: 1px solid var(--line);
+  font-weight: 570;
+  padding: 6px 8px;
+  font-size: 13px;
+  border-radius: 6px;
+}
+.presets button:hover,
+.presets button.picked {
+  border-color: #a4baff;
+  color: var(--blue);
+}
+.datebox label,
+.entry label {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 560;
+  margin: 10px 0;
+}
+.datebox input,
+.entry input {
+  background: white;
+  border: 1px solid #d7dfed;
+  border-radius: 8px;
+  padding: 8px 12px;
+  width: 100%;
+  min-width: 0;
+}
+.datebox p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 16px 0;
+}

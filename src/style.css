@@ -1,0 +1,163 @@
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+@import './styles/base.css' layer(base);
+@import './components/controls.css' layer(components);
+@import './features/reports/reports.css' layer(components);
+@import './features/reports/records.css' layer(components);
+@import './features/websites/websites.css' layer(components);
+@import './styles/pages.css' layer(components);
+@import './styles/responsive.css' layer(components);
+@theme {
+  --color-primary: #315ff4;
+  --color-ink: #131e37;
+}
+@layer components {
+  .form-field input[type='search'] {
+    @apply w-full min-w-0 rounded-lg border border-solid border-slate-300 bg-white py-2 pl-3 pr-10 text-sm;
+  }
+  .form-field input[type='search']::-webkit-search-cancel-button {
+    display: none;
+  }
+  .entry .form-field input[autocomplete='current-password'] {
+    @apply pr-10;
+  }
+  .form-field input[aria-invalid='true'],
+  .form-field input[aria-invalid='true']:focus {
+    border: 1px solid #b32741;
+    outline-color: #b32741;
+  }
+  .picker-menu {
+    width: min(260px, 78vw);
+  }
+  .picker-menu .active-option {
+    box-shadow: inset 0 0 0 1px #c7d6ff;
+  }
+  .day {
+    min-height: 30px;
+    border-radius: 6px;
+  }
+  .day:hover,
+  .day[aria-pressed='true'],
+  .pager button[aria-current='page'] {
+    background: var(--blue);
+    color: white;
+  }
+  .pager {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .pager .btn {
+    min-width: 30px;
+  }
+  .page-size .floating {
+    top: auto;
+    bottom: calc(100% + 8px);
+    max-height: min(300px, 60dvh);
+  }
+  .pager .option {
+    height: 44px;
+  }
+  .datebox {
+    width: min(308px, 84vw);
+  }
+  .datebox .presets {
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  .fitted main,
+  .fitted .records,
+  .fitted .ws-page,
+  .fitted .ws-page .ws-list {
+    @apply flex min-h-0 flex-1 flex-col;
+  }
+  .fitted .ws-page .ws-list {
+    overflow: visible;
+  }
+  .fitted .ws-page .ws-list .scroll,
+  .fitted .records > .scroll {
+    @apply min-h-0 flex-1;
+  }
+  .fitted .scroll {
+    border-radius: 0;
+  }
+  .fitted .pager,
+  .fitted .panel-header,
+  .fitted header,
+  .fitted .topline,
+  .fitted .ws-heading,
+  .fitted footer,
+  .fitted .ws-columns {
+    flex-shrink: 0;
+  }
+  .fitted .ws-list .pager {
+    background: white;
+    border-radius: 0 0 14px 14px;
+  }
+  @media (max-width: 940px) {
+    .ws-list .scroll [role='listitem'] {
+      padding-bottom: 10px;
+    }
+  }
+  @media (max-width: 700px) {
+    .pager {
+      gap: 5px;
+      justify-content: center;
+    }
+    .pager .btn {
+      padding-inline: 6px;
+      font-size: 12px;
+    }
+    .pager .page-size .floating {
+      right: 0;
+    }
+    .ws-list .pager {
+      padding: 8px;
+    }
+  }
+  .fitted {
+    height: 100dvh;
+  }
+  .records .sitename {
+    min-width: 105px;
+    white-space: nowrap;
+  }
+  .records .sitename .logobox {
+    flex-shrink: 0;
+  }
+  .fitted .records > .scroll,
+  .fitted .ws-list > .scroll {
+    min-height: 125px;
+  }
+  @media (max-height: 680px) {
+    /* When the controls need most of the screen, the document owns vertical scrolling. */
+    .fitted {
+      height: auto;
+      min-height: 100dvh;
+    }
+    .fitted main,
+    .fitted .records,
+    .fitted .ws-page,
+    .fitted .ws-page .ws-list,
+    .fitted .ws-page .ws-list .scroll,
+    .fitted .records > .scroll {
+      flex: none;
+      min-height: auto;
+    }
+    .fitted main {
+      margin-block: 0;
+    }
+    .fitted .records .panel-header {
+      padding-block: 10px;
+    }
+    .fitted .topline {
+      margin-bottom: 12px;
+    }
+    .fitted .bar {
+      padding-top: 6px;
+    }
+    .fitted main.shell {
+      padding-top: 12px;
+    }
+  }
+}
